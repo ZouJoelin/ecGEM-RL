@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use ecGEM-RL, please cite this software."
+type: software
+title: "ecGEM-RL: Molecular-to-Systems Learning for Enzyme Kinetic Prediction"
+authors:
+  - family-names: Zou
+    given-names: Jialin
+repository-code: "https://github.com/ZouJoelin/ecGEM-RL"
+url: "https://github.com/ZouJoelin/ecGEM-RL"
+license: MIT

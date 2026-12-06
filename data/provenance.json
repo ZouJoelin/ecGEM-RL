@@ -1,0 +1,48 @@
+{
+  "description": "Bundled metabolic inputs and fixed systems-learning tables.",
+  "files": [
+    {
+      "path": "ecgem/Saccharomyces_cerevisiae_dl.mat",
+      "sha256": "2778833c73315b51663ed1f56b701e153f117ed1c547350ea363bbf756bae99e",
+      "origin": "https://github.com/hongzhonglu/EnzymeTuning",
+      "upstream_path": "data/Saccharomyces_cerevisiae_dl.mat"
+    },
+    {
+      "path": "ecgem/Clim_all.csv",
+      "sha256": "767aad6ae4d5bf2491c9eb2f1fb6e23651ac889af7047c9d8f9637c85c224ac4",
+      "origin": "https://github.com/hongzhonglu/EnzymeTuning",
+      "upstream_path": "data/Clim_all.csv"
+    },
+    {
+      "path": "ecgem/growthdata.xlsx",
+      "sha256": "43d4292fdcb24b4d1fd0168f298a441bea1fdefe85d1dce01990bbaae9493ffd",
+      "origin": "https://github.com/hongzhonglu/EnzymeTuning",
+      "upstream_path": "data/growthdata.xlsx"
+    },
+    {
+      "path": "raw/controlled_queries.csv",
+      "sha256": "8be8c3847d67a44e314c9139ed8740ff3c07af228458deea019a9793891c1443",
+      "origin": "Prepared ecGEM-RL yeast mappings and condition partitions; see data/README.md."
+    },
+    {
+      "path": "raw/controlled_enzyme_reactions.csv",
+      "sha256": "76c3a08504b468db0e52dd2a5d6a341f12f6cc4e050afaeaf6d80353c91f6573",
+      "origin": "Prepared ecGEM-RL yeast mappings and condition partitions; see data/README.md."
+    },
+    {
+      "path": "raw/chemostat_conditions.csv",
+      "sha256": "11d463d5824a62732e5af762567c667fdb68c47ab5548f9af9ac77c94c3f8877",
+      "origin": "Prepared ecGEM-RL yeast mappings and condition partitions; see data/README.md."
+    },
+    {
+      "path": "raw/growth_assays.csv",
+      "sha256": "488977d46f7d1f7b71542b8f2b0bdc058d926aa95825472751418c807e7c3e9b",
+      "origin": "Prepared ecGEM-RL yeast mappings and condition partitions; see data/README.md."
+    },
+    {
+      "path": "raw/system_partitions.json",
+      "sha256": "7b8117037f6bdb96a7f3a9d22e1af4b16d7f3df4fe80d724f2689e161618f2ab",
+      "origin": "Prepared ecGEM-RL yeast mappings and condition partitions; see data/README.md."
+    }
+  ]
+}

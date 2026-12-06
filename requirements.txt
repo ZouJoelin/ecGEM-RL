@@ -1,0 +1,12 @@
+# Install a CUDA-enabled PyTorch build suitable for your driver.
+torch>=2.6,<3
+numpy>=2.0,<3
+pandas>=2.2,<3
+scipy>=1.13,<2
+fair-esm==2.0.0
+rdkit>=2024.9
+cobra>=0.29,<1
+optlang>=1.8,<2
+sympy>=1.13,<2
+gurobipy>=11,<14
+openpyxl>=3.1,<4

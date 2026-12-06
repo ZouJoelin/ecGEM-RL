@@ -1,0 +1,110 @@
+[
+  {
+    "fold": 0,
+    "chemostat": {
+      "train": [
+        3,
+        5,
+        2,
+        7,
+        4
+      ],
+      "validation": [
+        8
+      ],
+      "test": [
+        0,
+        1,
+        6
+      ]
+    },
+    "growth": {
+      "train": [
+        7,
+        6,
+        4,
+        0
+      ],
+      "validation": [
+        3
+      ],
+      "test": [
+        5,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "fold": 1,
+    "chemostat": {
+      "train": [
+        1,
+        6,
+        2,
+        7,
+        4
+      ],
+      "validation": [
+        0
+      ],
+      "test": [
+        8,
+        3,
+        5
+      ]
+    },
+    "growth": {
+      "train": [
+        1,
+        2,
+        4,
+        0
+      ],
+      "validation": [
+        5
+      ],
+      "test": [
+        3,
+        7,
+        6
+      ]
+    }
+  },
+  {
+    "fold": 2,
+    "chemostat": {
+      "train": [
+        1,
+        6,
+        8,
+        3,
+        5
+      ],
+      "validation": [
+        0
+      ],
+      "test": [
+        2,
+        7,
+        4
+      ]
+    },
+    "growth": {
+      "train": [
+        1,
+        2,
+        3,
+        7,
+        6
+      ],
+      "validation": [
+        5
+      ],
+      "test": [
+        4,
+        0
+      ]
+    }
+  }
+]

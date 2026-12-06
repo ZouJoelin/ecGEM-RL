@@ -1,0 +1,9 @@
+assay_id,carbon,exchange_id,observed_growth,oxygen,medium,assay
+0,D-fructose,r_1709,0.338,aerobic,MIN,Batch
+1,D-galactose,r_1710,0.28,aerobic,MIN,Batch
+2,D-glucose,r_1714,0.41,aerobic,MIN,Batch
+3,D-mannose,r_1715,0.33,aerobic,MIN,Batch
+4,acetate,r_1634,0.17,aerobic,MIN,Batch
+5,ethanol,r_1761,0.12,aerobic,MIN,Batch
+6,maltose,r_1931,0.4,aerobic,MIN,Batch
+7,sucrose,r_2058,0.39,aerobic,MIN,Batch

@@ -1,0 +1,25 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.cache/
+.DS_Store
+
+# Generated features, downloads, and experiment outputs
+outputs/
+data/features/
+data/external/
+data/raw/*
+!data/raw/controlled_queries.csv
+!data/raw/controlled_enzyme_reactions.csv
+!data/raw/chemostat_conditions.csv
+!data/raw/growth_assays.csv
+!data/raw/system_partitions.json
+
+# Local credentials and solver licenses
+.env
+.env.*
+*.lic
+*.pem
+*.key
